@@ -34,8 +34,10 @@
 <br><br>
 
 <!-- REPOS:START (update with your actual public repos before committing) -->
+
 <a href="https://github.com/mr-javed/school-management-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-1-dark.svg"><img src="./assets/repo-1-light.svg" width="49%" alt="school-management-system — Full-stack school management platform with Spring Boot REST API and role-based React/Next.js frontend."></picture></a>
-<a href="https://github.com/mr-javed/spring-security-starter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-2-dark.svg"><img src="./assets/repo-2-light.svg" width="49%" alt="spring-security-starter — Reference backend setup with JWT auth, OAuth2, Redis caching, and Flyway migrations."></picture></a>
+<a href="https://github.com/mr-javed/online-banking-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/repo-2-dark.svg"><img src="./assets/repo-2-light.svg" width="49%" alt="online-banking-system — Reference backend setup with JWT auth, OAuth2, Redis caching, and Flyway migrations."></picture></a>
+
 <!-- REPOS:END -->
 
 <br><br>
