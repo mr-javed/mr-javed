@@ -47,13 +47,6 @@
 
 <br><br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mr-javed/mr-javed/output/snake-dark.svg">
-  <img width="100%" alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/mr-javed/mr-javed/output/snake.svg">
-</picture>
-
-<br><br>
-
 <a href="https://javed.run.place">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
