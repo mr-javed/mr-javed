@@ -6,7 +6,12 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/profile.yml", "dark.svg", "light.svg", "README.md"]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/profile.yml"
+      - "dark.svg"
+      - "light.svg"
+      - "README.md"
 
 permissions:
   contents: write
@@ -28,6 +33,9 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/panels.py .
+      - name: Generate SHA-256 manifest
+        run: |
+          sha256sum README.md dark.svg light.svg assets/*.svg > assets/panels.sha256
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
